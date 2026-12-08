@@ -1,0 +1,406 @@
+[
+  {
+    "name": "A FAZENDA 2026",
+    "count": 7
+  },
+  {
+    "name": "ABERTOS",
+    "count": 64
+  },
+  {
+    "name": "AMC Plus",
+    "count": 82
+  },
+  {
+    "name": "Animacao",
+    "count": 1238
+  },
+  {
+    "name": "Apple TV",
+    "count": 6256
+  },
+  {
+    "name": "Aventura",
+    "count": 72
+  },
+  {
+    "name": "Ação",
+    "count": 2601
+  },
+  {
+    "name": "Brasil Paralelo",
+    "count": 284
+  },
+  {
+    "name": "CANAIS 24H | DESENHOS",
+    "count": 225
+  },
+  {
+    "name": "CANAIS 24H | LIVES & SHOWS",
+    "count": 52
+  },
+  {
+    "name": "CANAIS 24H | PREMIUM",
+    "count": 32
+  },
+  {
+    "name": "CANAIS 24H | SERIES",
+    "count": 225
+  },
+  {
+    "name": "CANAIS | FHD H265",
+    "count": 82
+  },
+  {
+    "name": "CANAIS | UHD 4K",
+    "count": 29
+  },
+  {
+    "name": "CINE SKY",
+    "count": 15
+  },
+  {
+    "name": "Cinema",
+    "count": 2
+  },
+  {
+    "name": "Claro video",
+    "count": 216
+  },
+  {
+    "name": "Comedia",
+    "count": 2915
+  },
+  {
+    "name": "Crime",
+    "count": 375
+  },
+  {
+    "name": "Crunchyroll",
+    "count": 7044
+  },
+  {
+    "name": "DISCOVERY",
+    "count": 35
+  },
+  {
+    "name": "DOCUMENTÁRIOS",
+    "count": 24
+  },
+  {
+    "name": "DirecTV",
+    "count": 3096
+  },
+  {
+    "name": "Discovery",
+    "count": 7431
+  },
+  {
+    "name": "Disney",
+    "count": 15772
+  },
+  {
+    "name": "Documentário",
+    "count": 1003
+  },
+  {
+    "name": "Doramas",
+    "count": 2832
+  },
+  {
+    "name": "Doramas Legendados",
+    "count": 14555
+  },
+  {
+    "name": "Drama",
+    "count": 3482
+  },
+  {
+    "name": "Dublagem Nao Oficial",
+    "count": 48
+  },
+  {
+    "name": "ESPECIAL DE NATAL",
+    "count": 249
+  },
+  {
+    "name": "ESPN",
+    "count": 30
+  },
+  {
+    "name": "ESPORTES",
+    "count": 22
+  },
+  {
+    "name": "EVENTOS EM DESTAQUE",
+    "count": 28
+  },
+  {
+    "name": "Especial Infantil",
+    "count": 56
+  },
+  {
+    "name": "Esportes",
+    "count": 204
+  },
+  {
+    "name": "FILMES E SÉRIES",
+    "count": 100
+  },
+  {
+    "name": "Familia",
+    "count": 87
+  },
+  {
+    "name": "Fantasia",
+    "count": 415
+  },
+  {
+    "name": "Faroeste",
+    "count": 186
+  },
+  {
+    "name": "Ficcao Cientifica",
+    "count": 457
+  },
+  {
+    "name": "Filmes | Drama",
+    "count": 4
+  },
+  {
+    "name": "Filmes | Ficcao",
+    "count": 1
+  },
+  {
+    "name": "Funimation Now",
+    "count": 956
+  },
+  {
+    "name": "GLOBO | CAPITAIS",
+    "count": 89
+  },
+  {
+    "name": "GLOBO | REGIONAIS",
+    "count": 287
+  },
+  {
+    "name": "Globoplay",
+    "count": 17794
+  },
+  {
+    "name": "Guerra",
+    "count": 158
+  },
+  {
+    "name": "HBO",
+    "count": 40
+  },
+  {
+    "name": "HBO Max",
+    "count": 16450
+  },
+  {
+    "name": "HISTORY",
+    "count": 11
+  },
+  {
+    "name": "INFANTIL",
+    "count": 40
+  },
+  {
+    "name": "Legendadas",
+    "count": 36221
+  },
+  {
+    "name": "Legendados",
+    "count": 10915
+  },
+  {
+    "name": "Lionsgate",
+    "count": 100
+  },
+  {
+    "name": "NOTICIAS",
+    "count": 43
+  },
+  {
+    "name": "Nacionais",
+    "count": 1149
+  },
+  {
+    "name": "Netflix",
+    "count": 32295
+  },
+  {
+    "name": "Novelas",
+    "count": 44708
+  },
+  {
+    "name": "Novelas Turcas",
+    "count": 6344
+  },
+  {
+    "name": "Outras Produtoras",
+    "count": 24892
+  },
+  {
+    "name": "PPV | AMAZON PRIME",
+    "count": 7
+  },
+  {
+    "name": "PPV | APPLE TV",
+    "count": 4
+  },
+  {
+    "name": "PPV | CAZÉTV",
+    "count": 3
+  },
+  {
+    "name": "PPV | DAZN",
+    "count": 5
+  },
+  {
+    "name": "PPV | DISNEY",
+    "count": 10
+  },
+  {
+    "name": "PPV | ESPORTES",
+    "count": 13
+  },
+  {
+    "name": "PPV | GOAT",
+    "count": 5
+  },
+  {
+    "name": "PPV | MAX",
+    "count": 7
+  },
+  {
+    "name": "PPV | NBA PASS",
+    "count": 13
+  },
+  {
+    "name": "PPV | NFL",
+    "count": 16
+  },
+  {
+    "name": "PPV | NSPORTS",
+    "count": 4
+  },
+  {
+    "name": "PPV | ONE FOOTBAL",
+    "count": 4
+  },
+  {
+    "name": "PPV | PARAMOUNT",
+    "count": 12
+  },
+  {
+    "name": "PREMIERE",
+    "count": 32
+  },
+  {
+    "name": "Paramount",
+    "count": 9013
+  },
+  {
+    "name": "PlutoTV",
+    "count": 122
+  },
+  {
+    "name": "Prime Video",
+    "count": 21513
+  },
+  {
+    "name": "Programas de TV",
+    "count": 339
+  },
+  {
+    "name": "REDE BANDEIRANTES",
+    "count": 31
+  },
+  {
+    "name": "REDE RECORD",
+    "count": 75
+  },
+  {
+    "name": "RELIGIOSOS",
+    "count": 42
+  },
+  {
+    "name": "ReelsShorts",
+    "count": 218
+  },
+  {
+    "name": "Religiosos",
+    "count": 103
+  },
+  {
+    "name": "Romance",
+    "count": 722
+  },
+  {
+    "name": "SBT",
+    "count": 824
+  },
+  {
+    "name": "SPORTV",
+    "count": 16
+  },
+  {
+    "name": "SPORTYNET",
+    "count": 4
+  },
+  {
+    "name": "Shows",
+    "count": 71
+  },
+  {
+    "name": "Stand Up Comedy",
+    "count": 26
+  },
+  {
+    "name": "Star",
+    "count": 4064
+  },
+  {
+    "name": "Suspense",
+    "count": 956
+  },
+  {
+    "name": "TELECINE",
+    "count": 30
+  },
+  {
+    "name": "Terror",
+    "count": 1935
+  },
+  {
+    "name": "Top Lançamentos 2026",
+    "count": 355
+  },
+  {
+    "name": "UFC PARAMOUNT",
+    "count": 3
+  },
+  {
+    "name": "UHD| 4K",
+    "count": 1761
+  },
+  {
+    "name": "Univer",
+    "count": 236
+  },
+  {
+    "name": "VARIEDADES",
+    "count": 64
+  },
+  {
+    "name": "adult",
+    "count": 12403
+  },
+  {
+    "name": "promo",
+    "count": 1
+  }
+]

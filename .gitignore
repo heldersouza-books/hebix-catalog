@@ -1,0 +1,34 @@
+# HEBIX IPTV Catalog
+# Generated from M3U playlist - DO NOT COMMIT SOURCE M3U
+
+# Source data (never commit)
+*.m3u
+*.m3u8
+hebix_lista.m3u
+
+# Credentials and secrets
+*.key
+*.pem
+*.token
+*.secret
+config.json
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
